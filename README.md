@@ -1,5 +1,5 @@
-I'm Goldy, 18. I study software development, and next to my studies I build websites for clients, and do various side projects, like learning C++.
+Goldy, 18 & I make websites and other things with C++ ocassionally :D
 
-For [KeurVeilig](https://keurveilig.nl), a tool inspection company working across the Netherlands, I built the site, the price calculator and the quote flow. It's still being maintained.
+For [KeurVeilig](https://keurveilig.nl), I built a site for a tool inspection company
 
-For [Michel Visuals](https://michelvisuals.com), a videographer, I designed and built a site to show his work from scratch.
+For [Michel Visuals](https://michelvisuals.com), A video editor, I built his site from 0 and designed it myself
